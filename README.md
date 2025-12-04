@@ -1,7 +1,7 @@
 # Nutrient-Prediction-from-NIR-Spectral-Data
 
 ## 1. Overview / Deskripsi Singkat
-Project ini membangun model machine learning untuk memprediksi kandungan nutrisi pakan ternak (misalnya protein kasar, serat kasar, abu, bahan kering, dan lainnya) menggunakan sinyal spektroskopi Near-Infrared (NIR).
+Project ini membangun model machine learning untuk memprediksi kandungan nutrisi pakan ternak (misalnya protein kasar, serat kasar, abu, bahan kering, dan lainnya) menggunakan sinyal spektroskopi Near-Infrared (NIR) yang dilaksanakan di Kelompok ternak Tri Mulyo Tengger.
 Model ini memungkinkan estimasi cepat, tanpa proses laboratorium, sehingga sangat bermanfaat untuk proses formulasi pakan, pengawasan kualitas, dan efisiensi produksi.
 
 ## 2. Dataset
